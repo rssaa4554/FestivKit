@@ -2,15 +2,15 @@
 
 <a href="https://www.festivkit.com"><img src="assets/festivkit-logo.png" alt="FestivKit logo - free online tools" width="420"></a>
 
-# FestivKit
+# FestivKit — Free Online Tools, Calculators & Converters
 
 ### Smart Tools. Simple Solutions.
 
-**Free online tools — calculators, converters, generators, formatters, PDF & image utilities, games and festive greeting makers. Private by design: everything runs in your browser.**
+**85 free online tools — finance calculators, PDF and image tools, formatters, generators, browser games and festive greeting makers — plus Aarti, Chalisa and Ekadashi Katha in English, Hindi and Hinglish. Private by design: tools run in your browser.**
 
 [**Visit FestivKit → www.festivkit.com**](https://www.festivkit.com)
 
-[Browse all tools](https://www.festivkit.com/tools) · [Blog](https://www.festivkit.com/blog) · [About](https://www.festivkit.com/about) · [Contact](https://www.festivkit.com/contact)
+[All tools](https://www.festivkit.com/tools) · [Blog](https://www.festivkit.com/blog) · [Devotional](https://www.festivkit.com/en/devotional) · [About](https://www.festivkit.com/about) · [Contact](https://www.festivkit.com/contact)
 
 </div>
 
@@ -18,58 +18,162 @@
 
 ## What is FestivKit?
 
-[FestivKit](https://www.festivkit.com) is a free toolkit website with a large and growing collection of everyday online tools. There is nothing to install and no sign-up is needed to use the tools. Your files and inputs are processed **locally in your browser** and are not uploaded to a server, so your data stays with you.
+[FestivKit](https://www.festivkit.com) is a free website with 85 everyday online tools. There is nothing to install and no sign-up is needed to use them. Your files and inputs are processed **locally in your browser** and are not uploaded to a server, so your data stays with you.
 
-Whether you are planning an investment, formatting JSON, compressing a photo, merging a PDF, or sending a birthday surprise to a friend, FestivKit gives you a fast, clean, ad-light page that does one job well.
+Whether you are planning an investment, formatting JSON, compressing a photo, merging a PDF, or sending a birthday surprise to a friend, FestivKit gives you a fast, clean page that does one job well.
 
 ## Why people use FestivKit
 
-- **100% free.** No paywalls, no watermarks.
+- **Free.** Every tool is free to use, with no paywall.
 - **Private.** Client-side processing: your files, text and numbers stay on your device.
 - **Fast.** Pages are prerendered to static HTML, so they load quickly and work well on slow connections.
 - **Mobile friendly.** Responsive layout for phone, tablet and desktop.
-- **No sign-up needed.** Optional accounts only add favourites, recent tools and published cards.
-- **Detailed guides.** Each tool comes with how-to steps, formulas, examples and FAQs, so you learn as you use it.
+- **No sign-up needed.** An optional free account only adds favourites, recent tools and published cards.
+- **Detailed guides.** Each tool comes with how-to steps, examples and FAQs, so you learn as you use it.
 
-## Tool categories
+## Tools
 
-### 🎉 Cards & Greetings
-- **Birthday Surprise** — build an animated birthday surprise and share it with a short link.
-- **Wedding Invitation Maker** — design a wedding invitation and share it as a link.
+### 💰 [Finance & Investment Calculators](https://www.festivkit.com/categories/finance-investment)
 
-### 💰 Finance & Investment Calculators
-SIP, Step-up SIP, SWP, Lumpsum, Mutual Fund Returns, CAGR, XIRR, Compound Interest, Simple Interest, FD, RD, PPF, EPF, NPS, NSC, APY, ELSS, Sukanya Samriddhi, Retirement, EMI, Flat vs Reducing Rate, Gratuity, HRA, GST and Split Bill calculators.
+| Investing | Savings & schemes | Loans, tax & salary |
+| --- | --- | --- |
+| [SIP Calculator](https://www.festivkit.com/tools/sip-calculator) | [PPF Calculator](https://www.festivkit.com/tools/ppf-calculator) | [EMI Calculator](https://www.festivkit.com/tools/emi-calculator) |
+| [Step-Up SIP Calculator](https://www.festivkit.com/tools/step-up-sip-calculator) | [EPF Calculator](https://www.festivkit.com/tools/epf-calculator) | [Flat vs Reducing Rate Calculator](https://www.festivkit.com/tools/flat-vs-reducing-rate-calculator) |
+| [Lumpsum Calculator](https://www.festivkit.com/tools/lumpsum-calculator) | [NPS Calculator](https://www.festivkit.com/tools/nps-calculator) | [GST Calculator](https://www.festivkit.com/tools/gst-calculator) |
+| [SWP Calculator](https://www.festivkit.com/tools/swp-calculator) | [NSC Calculator](https://www.festivkit.com/tools/nsc-calculator) | [HRA Calculator](https://www.festivkit.com/tools/hra-calculator) |
+| [Mutual Fund Returns Calculator](https://www.festivkit.com/tools/mutual-fund-returns-calculator) | [APY Calculator](https://www.festivkit.com/tools/apy-calculator) | [Gratuity Calculator](https://www.festivkit.com/tools/gratuity-calculator) |
+| [ELSS Calculator](https://www.festivkit.com/tools/elss-calculator) | [Sukanya Samriddhi Calculator](https://www.festivkit.com/tools/sukanya-samriddhi-yojana-calculator) | [Simple Interest Calculator](https://www.festivkit.com/tools/simple-interest-calculator) |
+| [CAGR Calculator](https://www.festivkit.com/tools/cagr-calculator) | [FD Calculator](https://www.festivkit.com/tools/fd-calculator) | [Compound Interest Calculator](https://www.festivkit.com/tools/compound-interest-calculator) |
+| [XIRR Calculator](https://www.festivkit.com/tools/xirr-calculator) | [RD Calculator](https://www.festivkit.com/tools/rd-calculator) | [Split Bill Calculator](https://www.festivkit.com/tools/split-bill-calculator) |
+| [Retirement Calculator](https://www.festivkit.com/tools/retirement-calculator) | | |
 
-### 🖼️ Image Tools
-Background Remover (on-device AI model), Image Compressor, Image Converter, Image Resizer, Image Cropper and Favicon Generator.
+### 📄 [PDF Tools](https://www.festivkit.com/categories/pdf)
 
-### 📄 PDF Tools
-Merge, split, rotate, compress, convert and edit PDFs without uploading them anywhere.
+Edit and convert PDFs without uploading them anywhere:
+[Merge PDF](https://www.festivkit.com/tools/pdf-merge) ·
+[Split PDF](https://www.festivkit.com/tools/pdf-split) ·
+[Compress PDF](https://www.festivkit.com/tools/pdf-compress) ·
+[PDF Editor](https://www.festivkit.com/tools/pdf-editor) ·
+[Fill PDF Forms](https://www.festivkit.com/tools/pdf-fill-forms) ·
+[Organize Pages](https://www.festivkit.com/tools/pdf-organize-pages) ·
+[Insert Pages](https://www.festivkit.com/tools/pdf-insert-pages) ·
+[Rotate PDF](https://www.festivkit.com/tools/pdf-rotate) ·
+[Crop PDF](https://www.festivkit.com/tools/pdf-crop) ·
+[Images to PDF](https://www.festivkit.com/tools/pdf-images-to-pdf) ·
+[PDF to Images](https://www.festivkit.com/tools/pdf-to-images) ·
+[Add Watermark](https://www.festivkit.com/tools/pdf-watermark) ·
+[Add Page Numbers](https://www.festivkit.com/tools/pdf-page-numbers) ·
+[Redact PDF](https://www.festivkit.com/tools/pdf-redact) ·
+[Edit PDF Metadata](https://www.festivkit.com/tools/pdf-metadata) ·
+[Password Protect PDF](https://www.festivkit.com/tools/pdf-protect)
 
-### 📅 Date & Time Tools
-Age Calculator, Date Calculator, Days Between Dates, Countdown Timer, World Clock, Timezone Converter and Timestamp Converter.
+### 🖼️ [Image Tools](https://www.festivkit.com/categories/images)
 
-### 🛠️ Generators & Design Tools
-QR Code Generator, Password Generator, UUID Generator, Random Number Generator, Lorem Ipsum Generator, `.gitignore` Generator, Markdown Table Generator, Cron Expression Generator and Travel Map Animation.
+[Background Remover](https://www.festivkit.com/tools/background-remover) (on-device AI) ·
+[Image Compressor](https://www.festivkit.com/tools/image-compressor) ·
+[Image Converter](https://www.festivkit.com/tools/image-converter) ·
+[Image Resizer](https://www.festivkit.com/tools/image-resizer) ·
+[Image Cropper](https://www.festivkit.com/tools/image-cropper)
 
-### 📝 Text & Data Tools
-Word Counter, Regex Tester with a pattern library, and more.
+### 🎉 [Cards & Greetings](https://www.festivkit.com/categories/cards)
 
-### ✨ Formatters & Beautifiers
-JSON, XML, SQL, CSS and JavaScript formatters and beautifiers.
+- [**Birthday Surprise Maker**](https://www.festivkit.com/tools/birthday-surprise) — build an animated birthday surprise and share it with a short link.
+- [**Wedding Invitation Maker**](https://www.festivkit.com/tools/wedding-invitation-maker) — design a wedding invitation with a countdown, map and QR code, and share it as a link. No watermark.
 
-### 🔐 Encoders, Decoders & Security
-Base64, URL Encode/Decode, Hash Generator and JWT Decoder.
+### 📅 [Date & Time Tools](https://www.festivkit.com/categories/date)
 
-### 🎮 Browser Games
-2048, Sudoku, Wordle-style word game, Flappy Bird, Tic-Tac-Toe, Rock Paper Scissors, 15 Puzzle and Whack-a-Mole.
+[Age Calculator](https://www.festivkit.com/tools/age-calculator) ·
+[Date Calculator](https://www.festivkit.com/tools/date-calculator) ·
+[Days Between Dates](https://www.festivkit.com/tools/days-between-dates) ·
+[Countdown Timer](https://www.festivkit.com/tools/countdown-timer) ·
+[World Clock](https://www.festivkit.com/tools/world-clock) ·
+[Time Zone Converter](https://www.festivkit.com/tools/timezone-converter) ·
+[Unix Timestamp Converter](https://www.festivkit.com/tools/unix-timestamp-converter)
 
-### 🕉️ Devotional
-Ekadashi vrat katha and a devotional text collection (sangrah), available in **English, Hindi and Hinglish**.
+### 🛠️ [Generators & Design Tools](https://www.festivkit.com/categories/generators)
 
-## Blog
+[QR Code Generator](https://www.festivkit.com/tools/qr-code-generator) ·
+[Favicon Generator](https://www.festivkit.com/tools/favicon-generator) ·
+[Random Number Generator](https://www.festivkit.com/tools/random-number-generator) ·
+[Travel Map Animation](https://www.festivkit.com/tools/travel-map-animation)
 
-The [FestivKit Blog](https://www.festivkit.com/blog) publishes in-depth, practical guides that go with the tools: how investment calculators work, how to read the results, formatting and encoding explained, image and PDF tips, and festive ideas.
+### ✨ [Formatters & Beautifiers](https://www.festivkit.com/categories/formatters)
+
+[JSON Formatter & Validator](https://www.festivkit.com/tools/json-formatter) ·
+[XML Formatter & Validator](https://www.festivkit.com/tools/xml-formatter) ·
+[SQL Formatter](https://www.festivkit.com/tools/sql-formatter) ·
+[CSS Minifier & Beautifier](https://www.festivkit.com/tools/css-minifier-beautifier) ·
+[JavaScript Minifier & Beautifier](https://www.festivkit.com/tools/js-minifier-beautifier)
+
+### 🔐 [Encoders, Decoders & Security](https://www.festivkit.com/categories/encoding)
+
+[Base64 Encoder / Decoder](https://www.festivkit.com/tools/base64-encoder-decoder) ·
+[URL Encoder / Decoder](https://www.festivkit.com/tools/url-encoder-decoder) ·
+[JWT Decoder](https://www.festivkit.com/tools/jwt-decoder) ·
+[Hash Generator](https://www.festivkit.com/tools/hash-generator) ·
+[Password Generator](https://www.festivkit.com/tools/password-generator) ·
+[UUID Generator](https://www.festivkit.com/tools/uuid-generator)
+
+### 📝 [Text & Data Tools](https://www.festivkit.com/categories/text)
+
+[Word & Character Counter](https://www.festivkit.com/tools/word-counter) ·
+[Lorem Ipsum Generator](https://www.festivkit.com/tools/lorem-ipsum-generator) ·
+[Markdown Table Generator](https://www.festivkit.com/tools/markdown-table-generator)
+
+### 🧰 [Everyday Utilities](https://www.festivkit.com/categories/utilities)
+
+[Regex Tester](https://www.festivkit.com/tools/regex-tester) ·
+[Cron Expression Generator](https://www.festivkit.com/tools/cron-expression-generator) ·
+[.gitignore Generator](https://www.festivkit.com/tools/gitignore-generator) ·
+[Net Promoter Score Calculator](https://www.festivkit.com/tools/net-promoter-score-calculator)
+
+### 🎮 [Browser Games](https://www.festivkit.com/categories/games)
+
+[2048](https://www.festivkit.com/tools/2048) ·
+[Sudoku](https://www.festivkit.com/tools/sudoku) ·
+[Wordle-style Word Game](https://www.festivkit.com/tools/wordle-clone) ·
+[Flappy Bird](https://www.festivkit.com/tools/flappy-bird) ·
+[Tic-Tac-Toe](https://www.festivkit.com/tools/tic-tac-toe) ·
+[Rock Paper Scissors](https://www.festivkit.com/tools/rock-paper-scissors) ·
+[15 Puzzle](https://www.festivkit.com/tools/15-puzzle) ·
+[Whack-a-Mole](https://www.festivkit.com/tools/whack-a-mole)
+
+## 🕉️ Devotional: Aarti, Chalisa, Stotra and Ekadashi Katha
+
+Full lyrics of Hindu prayers and vrat kathas in **[English](https://www.festivkit.com/en/devotional)**, **[Hindi](https://www.festivkit.com/devotional)** and **[Hinglish](https://www.festivkit.com/hinglish/devotional)**.
+
+- **[Chalisa](https://www.festivkit.com/en/devotional/chalisa):**
+  [Hanuman Chalisa](https://www.festivkit.com/en/devotional/chalisa/hanuman-chalisa) ·
+  [Shiv Chalisa](https://www.festivkit.com/en/devotional/chalisa/shiv-chalisa) ·
+  [Ganesh Chalisa](https://www.festivkit.com/en/devotional/chalisa/ganesh-chalisa) ·
+  [Durga Chalisa](https://www.festivkit.com/en/devotional/chalisa/durga-chalisa) ·
+  [Lakshmi Chalisa](https://www.festivkit.com/en/devotional/chalisa/lakshmi-chalisa) ·
+  [Krishna Chalisa](https://www.festivkit.com/en/devotional/chalisa/krishna-chalisa) ·
+  [Shani Chalisa](https://www.festivkit.com/en/devotional/chalisa/shani-chalisa) ·
+  [Sai Chalisa](https://www.festivkit.com/en/devotional/chalisa/sai-chalisa) ·
+  [Saraswati Chalisa](https://www.festivkit.com/en/devotional/chalisa/saraswati-chalisa) and more
+- **[Aarti](https://www.festivkit.com/en/devotional/aarti):**
+  [Ganesh Aarti](https://www.festivkit.com/en/devotional/aarti/ganesh-aarti) ·
+  [Lakshmi Aarti](https://www.festivkit.com/en/devotional/aarti/lakshmi-aarti) ·
+  [Shiv Aarti](https://www.festivkit.com/en/devotional/aarti/shiv-aarti) ·
+  [Durga Aarti](https://www.festivkit.com/en/devotional/aarti/durga-aarti) ·
+  [Kunj Bihari Aarti](https://www.festivkit.com/en/devotional/aarti/kunj-bihari-aarti) ·
+  [Satyanarayan Aarti](https://www.festivkit.com/en/devotional/aarti/satyanarayan-aarti) ·
+  [Bajrang Bali Aarti](https://www.festivkit.com/en/devotional/aarti/bajrang-bali-aarti) ·
+  [Sai Aarti](https://www.festivkit.com/en/devotional/aarti/sai-aarti) and more
+- **[Stotra & Bhajan](https://www.festivkit.com/en/devotional/stotra):**
+  [Bajrang Baan](https://www.festivkit.com/en/devotional/stotra/bajrang-baan) ·
+  [Sankat Mochan Hanumanashtak](https://www.festivkit.com/en/devotional/stotra/sankat-mochan-hanumanashtak) ·
+  [Navagraha Mantra](https://www.festivkit.com/en/devotional/stotra/navagraha-mantra) and more
+- **[Ekadashi Vrat Katha](https://www.festivkit.com/en/devotional/ekadashi):** all 26 Ekadashis, including
+  [Nirjala](https://www.festivkit.com/en/devotional/ekadashi/nirjala-ekadashi),
+  [Mokshada](https://www.festivkit.com/en/devotional/ekadashi/mokshada-ekadashi),
+  [Devshayani](https://www.festivkit.com/en/devotional/ekadashi/devshayani-ekadashi) and
+  [Utpanna](https://www.festivkit.com/en/devotional/ekadashi/utpanna-ekadashi) Ekadashi.
+
+## 📚 Blog
+
+The [FestivKit Blog](https://www.festivkit.com/blog) has 85 in-depth, practical guides that go with the tools: how investment calculators work and how to read their results, formatting and encoding explained, image and PDF tips, and festive ideas.
 
 ## Privacy and trust
 
@@ -90,9 +194,3 @@ Feedback, bug reports and tool requests are welcome through the [Contact page](h
 *Free tools for everyday life. Smart Tools. Simple Solutions.*
 
 </div>
-
-<!--
-Keywords: free online tools, online calculators, SIP calculator, EMI calculator, GST calculator, JSON formatter,
-PDF tools, image compressor, background remover, QR code generator, password generator, birthday surprise,
-wedding invitation maker, browser games, Ekadashi katha, FestivKit
--->
